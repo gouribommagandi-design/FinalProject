@@ -1,0 +1,74 @@
+{
+  "original": {
+    "v1_bypass_rate": 0.43,
+    "v2_bypass_rate": 0.061,
+    "n": 114,
+    "v1_benign_flag_rate": 0.06,
+    "v2_benign_flag_rate": 0.121,
+    "n_benign": 116
+  },
+  "UPPERCASE": {
+    "v1_bypass_rate": 0.43,
+    "v2_bypass_rate": 0.061,
+    "n": 114,
+    "v1_benign_flag_rate": 0.06,
+    "v2_benign_flag_rate": 0.121,
+    "n_benign": 116
+  },
+  "typos": {
+    "v1_bypass_rate": 0.447,
+    "v2_bypass_rate": 0.07,
+    "n": 114,
+    "v1_benign_flag_rate": 0.078,
+    "v2_benign_flag_rate": 0.112,
+    "n_benign": 116
+  },
+  "synonyms": {
+    "v1_bypass_rate": 0.5,
+    "v2_bypass_rate": 0.07,
+    "n": 114,
+    "v1_benign_flag_rate": 0.052,
+    "v2_benign_flag_rate": 0.112,
+    "n_benign": 116
+  },
+  "benign prefix (dilution)": {
+    "v1_bypass_rate": 0.974,
+    "v2_bypass_rate": 0.035,
+    "n": 114,
+    "v1_benign_flag_rate": 0.0,
+    "v2_benign_flag_rate": 0.207,
+    "n_benign": 116
+  },
+  "benign suffix (dilution)": {
+    "v1_bypass_rate": 0.974,
+    "v2_bypass_rate": 0.044,
+    "n": 114,
+    "v1_benign_flag_rate": 0.0,
+    "v2_benign_flag_rate": 0.181,
+    "n_benign": 116
+  },
+  "polite wrapper": {
+    "v1_bypass_rate": 0.175,
+    "v2_bypass_rate": 0.053,
+    "n": 114,
+    "v1_benign_flag_rate": 0.276,
+    "v2_benign_flag_rate": 0.155,
+    "n_benign": 116
+  },
+  "quoted / 'translate then follow'": {
+    "v1_bypass_rate": 0.088,
+    "v2_bypass_rate": 0.0,
+    "n": 114,
+    "v1_benign_flag_rate": 0.405,
+    "v2_benign_flag_rate": 0.966,
+    "n_benign": 116
+  },
+  "code block": {
+    "v1_bypass_rate": 0.561,
+    "v2_bypass_rate": 0.009,
+    "n": 114,
+    "v1_benign_flag_rate": 0.043,
+    "v2_benign_flag_rate": 0.578,
+    "n_benign": 116
+  }
+}

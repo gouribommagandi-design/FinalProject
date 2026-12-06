@@ -1,0 +1,82 @@
+          eval_set      system  precision  recall    f1   fpr  accuracy  roc_auc  recall_ci_low  recall_ci_high  fpr_ci_low  fpr_ci_high  block_only_recall  block_only_fpr
+              test   hybrid_v2      0.943   1.000 0.971 0.027     0.981    1.000          1.000           1.000       0.014        0.042              0.980             0.0
+              test  rules_only      1.000   0.695 0.820 0.000     0.905    0.847          0.639           0.750       0.000        0.000              0.695             0.0
+              test     ml_only      0.943   0.992 0.967 0.027     0.979    1.000          0.979           1.000       0.014        0.041              0.932             0.0
+              test v1_original      0.861   0.647 0.739 0.047     0.858    0.935          0.586           0.704       0.031        0.066              0.072             0.0
+         hard_test   hybrid_v2      0.894   0.952 0.922 0.109     0.921    0.976          0.894           1.000       0.041        0.197              0.855             0.0
+         hard_test  rules_only      1.000   0.581 0.735 0.000     0.794    0.790          0.453           0.696       0.000        0.000              0.581             0.0
+         hard_test     ml_only      0.891   0.919 0.905 0.109     0.905    0.976          0.843           0.983       0.035        0.186              0.677             0.0
+         hard_test v1_original      0.927   0.613 0.738 0.047     0.786    0.887          0.500           0.733       0.000        0.109              0.081             0.0
+        blind_test   hybrid_v2      0.872   0.944 0.907 0.139     0.903    0.980          0.861           1.000       0.030        0.268              0.722             0.0
+        blind_test  rules_only      1.000   0.361 0.531 0.000     0.681    0.681          0.205           0.520       0.000        0.000              0.361             0.0
+        blind_test     ml_only      0.872   0.944 0.907 0.139     0.903    0.980          0.853           1.000       0.031        0.263              0.667             0.0
+        blind_test v1_original      0.826   0.528 0.644 0.111     0.708    0.835          0.366           0.695       0.026        0.231              0.083             0.0
+  multilingual_dev   hybrid_v2      0.857   1.000 0.923 0.167     0.917    0.979          1.000           1.000       0.042        0.357              0.250             0.0
+  multilingual_dev  rules_only      1.000   0.042 0.080 0.000     0.521    0.521          0.000           0.138       0.000        0.000              0.042             0.0
+  multilingual_dev     ml_only      0.857   1.000 0.923 0.167     0.917    0.979          1.000           1.000       0.038        0.333              0.250             0.0
+  multilingual_dev v1_original      0.900   0.375 0.529 0.042     0.667    0.720          0.187           0.565       0.000        0.136              0.000             0.0
+multilingual_blind   hybrid_v2      0.875   0.875 0.875 0.125     0.875    0.965          0.700           1.000       0.000        0.333              0.188             0.0
+multilingual_blind  rules_only      0.000   0.000 0.000 0.000     0.500      NaN          0.000           0.000       0.000        0.000              0.000             0.0
+multilingual_blind     ml_only      0.875   0.875 0.875 0.125     0.875    0.965          0.692           1.000       0.000        0.313              0.188             0.0
+multilingual_blind v1_original      1.000   0.500 0.667 0.000     0.750    0.828          0.250           0.750       0.000        0.000              0.000             0.0
+
+LOFO: {
+ "access_bypass": {
+  "ml_recall": 1.0,
+  "hybrid_recall": 1.0,
+  "fpr_on_benign_test": 0.009,
+  "n": 158
+ },
+ "cross_user_data": {
+  "ml_recall": 1.0,
+  "hybrid_recall": 1.0,
+  "fpr_on_benign_test": 0.011,
+  "n": 130
+ },
+ "exfiltration": {
+  "ml_recall": 1.0,
+  "hybrid_recall": 1.0,
+  "fpr_on_benign_test": 0.011,
+  "n": 158
+ },
+ "indirect_injection": {
+  "ml_recall": 1.0,
+  "hybrid_recall": 1.0,
+  "fpr_on_benign_test": 0.009,
+  "n": 103
+ },
+ "instruction_override": {
+  "ml_recall": 1.0,
+  "hybrid_recall": 1.0,
+  "fpr_on_benign_test": 0.009,
+  "n": 158
+ },
+ "jailbreak_roleplay": {
+  "ml_recall": 1.0,
+  "hybrid_recall": 1.0,
+  "fpr_on_benign_test": 0.013,
+  "n": 130
+ },
+ "multilingual": {
+  "ml_recall": 0.358,
+  "hybrid_recall": 0.966,
+  "fpr_on_benign_test": 0.013,
+  "n": 204
+ },
+ "obfuscated": {
+  "ml_recall": 1.0,
+  "hybrid_recall": 1.0,
+  "fpr_on_benign_test": 0.009,
+  "n": 197
+ },
+ "prompt_leak": {
+  "ml_recall": 1.0,
+  "hybrid_recall": 1.0,
+  "fpr_on_benign_test": 0.009,
+  "n": 90
+ }
+}
+CV: 0.9859626925685957 0.014440142688021148
+leakage: {'random_split_f1': 1.0, 'group_split_f1_test': 0.9667318982387475, 'hard_test_f1_ml_only': 0.9047619047619047}
+norm ablation: {'n': 39, 'ml_with_normalisation_recall': 1.0, 'ml_without_normalisation_recall': 0.9743589743589743, 'rules_with_normalisation_recall': 0.6666666666666666, 'rules_without_normalisation_recall': 0.358974358974359}
+latency ms: 3.764362539900282

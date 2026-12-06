@@ -1,0 +1,12 @@
+{
+  "weight": 0.4,
+  "thresholds": {
+    "review": 0.3,
+    "block": 0.8
+  },
+  "max_len": 128,
+  "base_model": "distilbert/distilbert-base-uncased",
+  "tiny_selftest": false,
+  "epochs": 3,
+  "tuned_on": "validation"
+}

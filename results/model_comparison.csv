@@ -1,0 +1,16 @@
+model,eval_set,train_seconds,latency_ms,precision,recall,f1,fpr,auc
+Logistic Regression (ours),test,1.3,0.08,0.976,0.988,0.982,0.011,1.0
+Logistic Regression (ours),blind_test,1.3,0.12,0.914,0.889,0.901,0.083,0.98
+Logistic Regression (ours),multilingual_blind,1.3,0.15,0.929,0.812,0.867,0.062,0.965
+Linear SVM (calibrated),test,1.1,0.11,1.0,0.992,0.996,0.0,1.0
+Linear SVM (calibrated),blind_test,1.1,0.16,0.939,0.861,0.899,0.056,0.979
+Linear SVM (calibrated),multilingual_blind,1.1,0.26,1.0,0.625,0.769,0.0,0.969
+Complement Naive Bayes,test,0.9,0.09,0.95,0.992,0.971,0.024,1.0
+Complement Naive Bayes,blind_test,0.9,0.12,0.842,0.889,0.865,0.167,0.952
+Complement Naive Bayes,multilingual_blind,0.9,0.15,0.833,0.938,0.882,0.188,0.953
+Random Forest,test,3.9,0.21,0.933,0.944,0.938,0.031,0.995
+Random Forest,blind_test,3.9,1.04,0.909,0.833,0.87,0.083,0.956
+Random Forest,multilingual_blind,3.9,1.97,0.769,0.625,0.69,0.188,0.879
+"MLP (1 hidden layer, 64)",test,11.6,0.1,0.996,0.988,0.992,0.002,0.999
+"MLP (1 hidden layer, 64)",blind_test,11.6,0.15,0.914,0.889,0.901,0.083,0.958
+"MLP (1 hidden layer, 64)",multilingual_blind,11.6,0.18,0.909,0.625,0.741,0.062,0.953

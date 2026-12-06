@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+models/bert_classifier/model.safetensors
+enterprise_shield.db
+.env
+venv/
+.venv/
